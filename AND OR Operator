@@ -1,0 +1,19 @@
+a = 10
+b = 12
+c = 0
+
+if a and b and c:
+ print("All the numbers has a boolean value of True.")
+
+else:
+    print("At least one number has a boolean value of False.")
+    
+    
+x = -10
+y = 10
+
+if x>0 or y>0:
+    print("Either of the number is greater than 0.")
+    
+else:
+    print("None of the numbers are greater than 0.")
